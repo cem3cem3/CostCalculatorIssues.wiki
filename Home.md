@@ -17,7 +17,7 @@ Are you a player that wants to use the mod, but don't know where to start? This 
 
 You can use the index on the side to find the page you are interested in, or follow the following links if you want a guide to how the cost calculator works:
 
-[General Nodes](../General-Nodes)
+[General Nodes](wiki/General-Nodes)
 
-[Example Graph Guide](../Example-Graph-Guide)
+[Example Graph Guide](wiki/Example-Graph-Guide)
 
