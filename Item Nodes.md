@@ -1,6 +1,6 @@
 ## Items/Ingredient
 
-![Ingredient Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredient Node.png)
+![Ingredient Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredient%20Node.png)
 
 The ingredient node is used to generate an item with a value. It can be used to specify a buy price for an item.
 
@@ -12,9 +12,9 @@ The Currency and Price property defines the value of the item in the chosen curr
 
 ## Items/Ingredients list
 
-![Ingredients List Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredients List Node.png)
+![Ingredients List Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredients%20List%20Node.png)
 
-![Ingredients List Node Expanded](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredients List Node Expanded.png)
+![Ingredients List Node Expanded](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredients%20List%20Node%20Expanded.png)
 
 The Ingredients list node lists the ingredients and labor needed to make one of the input item.
 

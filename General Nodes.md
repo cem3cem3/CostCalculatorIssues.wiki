@@ -4,7 +4,7 @@ Nodes are the building blocks of functionality of this mod. However they all hav
 
 Here is an example of a node:
 
-![Ingredient Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredient Node.png)
+![Ingredient Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredient%20Node.png)
 
 Nodes consist of a title, properties, inputs and outputs. 
 
