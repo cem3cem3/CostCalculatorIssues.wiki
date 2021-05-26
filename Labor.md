@@ -1,6 +1,6 @@
 ## Labor/Upgrade Module
 
-![Upgrade Module Node](images/Upgrade Module Node.png)
+![Upgrade Module Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Upgrade Module Node.png)
 
 The upgrade module node represents a crafting table module that can provide efficiencies to tables. 
 
@@ -12,7 +12,7 @@ Besides simply outputting efficiency data, it also has an input for a Labor/Play
 
 ## Labor/Player Module
 
-![Player Node](images/Player Node.png)
+![Player Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Player Node.png)
 
 The player module node represents a player. This node provides efficiencies that the players skills provide. Note that because of the implementation of choose able talents in Eco,  these will not be included for efficiencies as they are inconsistent in multiple ways.
 
@@ -20,7 +20,7 @@ The player module node represents a player. This node provides efficiencies that
 
 ## Labor/Labor Module
 
-![Labor Node](images/Labor Node.png)
+![Labor Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Labor Node.png)
 
 The labor module assigns a value to each labor that the player can provide, and does so depending on the players efficiencies. This means that for this node will, for instance, assign half the given value to a type of labor, where that player has a skill reducing the labors calorie cost by 50%.
 

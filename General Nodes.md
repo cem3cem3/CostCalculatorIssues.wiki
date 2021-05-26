@@ -4,7 +4,7 @@ Nodes are the building blocks of functionality of this mod. However they all hav
 
 Here is an example of a node:
 
-![Ingredient Node](images/Ingredient Node.png)
+![Ingredient Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Ingredient Node.png)
 
 Nodes consist of a title, properties, inputs and outputs. 
 
@@ -30,7 +30,7 @@ However, not all outputs can be connected to all inputs. You will have to manage
 
 Below are the main data types that input and outputs can have:
 
-#### Products ![Products](images/Products.png) 
+#### Products ![Products](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Products.png) 
 
 Circular connections specify products and values. These hold data on the item that is being crafted and its value or just a value. 
 
@@ -38,7 +38,7 @@ A yellow circle indicates a single value. It only holds currency data without an
 
 A blue circle indicates an item including its value.
 
-#### Tables and Labor: ![Tables](images/Tables.png)
+#### Tables and Labor: ![Tables](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Tables.png)
 
 Square connections specify tables and Labor. 
 
@@ -46,7 +46,7 @@ For green squares these represent crafting benches and hold data on crafting pri
 
 For cyan squares these represent labor and hold data on the value for different labor types. Note that if a node takes a particular type of labor (for instance for crafts) and no labor from the input matches it, it will not be taken into account.
 
-#### Efficiencies: ![upgrades](images/upgrades.png)
+#### Efficiencies: ![upgrades](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/upgrades.png)
 
 Triangle connections specify efficiencies such as those of modules and player perks.
 

@@ -1,6 +1,6 @@
 ## Value/Currency Value
 
-![Currency Value Node](images/Currency Value Node.png)
+![Currency Value Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Currency Value Node.png)
 
 The Currency Value node specifies a value of a particular currency. This can then be used to specify the value of an Item/Ingredient node, for instance.
 
@@ -8,9 +8,9 @@ The Currency Value node specifies a value of a particular currency. This can the
 
 ## Value/Value
 
-![Value Node](images/Value Node.png)
+![Value Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Value Node.png)
 
-![Value Node Expanded](images/Value Node Expanded.png)
+![Value Node Expanded](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Value Node Expanded.png)
 
 The Value node is used to display the value of its input. As this node is gray, it can input both an item and value type as well as a single value type.
 
@@ -22,7 +22,7 @@ Inputting an item and value type will calculate that items value. Unlike the Ite
 
 ## Value/Value Addition
 
-![Value Addition Node](images/Value Addition Node.png)
+![Value Addition Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Value Addition Node.png)
 
 The Value Addition node is used to add the value of multiple inputs. For instance, this node can be used with two Value/Currency Value nodes with two different currencies to build value data containing multiple currencies that could then be used to specify the value of an Item/Ingredient node.
 
