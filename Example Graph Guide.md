@@ -80,11 +80,7 @@ Now is also a good time to mention the meaning of the "(S)"s next to the ingredi
 
 In our case, these crafts are both static ingredients, however, the modules time efficiency is still taken into account when finding out how much fuel is needed for one iteration, though in this case that amount becomes even more insignificant.
 
-
-
-
-
-
+### Finishing words
 
 This is the end of our example graph and hopefully this guide has given you an insight on how to build your own graphs. There are some nodes that have not been mentioned in this guide, so be sure to check out the rest of this wiki to find out more and to see more specific descriptions on how they work.
 
