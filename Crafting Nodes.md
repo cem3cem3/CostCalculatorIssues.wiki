@@ -1,6 +1,6 @@
 ## Crafting/Crafting Table
 
-![Crafting Table Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Crafting%20Table%20Node.png)
+![Crafting Table Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/nodes/Crafting%20Table%20Node.png)
 
 The crafting table node specifies a crafting table to be used in conjunction with the Crafting/Crafting Recipe node.
 
@@ -18,9 +18,9 @@ The upgrades input specifies the efficiencies that the crafts using this table w
 
 ## Crafting/Crafting Recipe
 
-![Crafting Recipe Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Crafting%20Recipe%20Node.png)
+![Crafting Recipe Node](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/nodes/Crafting%20Recipe%20Node.png)
 
-![Crafting Recipe Node Expanded](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Crafting%20Recipe%20Node%20Expanded.png)
+![Crafting Recipe Node Expanded](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/nodes/Crafting%20Recipe%20Node%20Expanded.png)
 
 The crafting recipe node specifies a craft. When not connected to a table, the node will only show to have a table and a labor input. Once the table input is connected to a valid Crafting/Crafting Table node however, it will gain a recipe property. Once a valid recipe is specified, new input and outputs will be added to the node, corresponding to the ingredient and products for that recipe.
 

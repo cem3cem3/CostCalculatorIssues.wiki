@@ -10,7 +10,7 @@ We want to buy tomatoes and corn from our local farmer cook them on a campfire a
 
 First, this means that we will want to specify the price we want to buy these items. This is done easily with the Items/Ingredient node.
 
-![Guide Buy Nodes](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Buy%20Nodes.png)
+![Guide Buy Nodes](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Buy%20Nodes.png)
 
 Here we have added two Items/Ingredient nodes. In this case we are saying that tomatoes cost 0.8Coin per tomato and that corn costs 1Coin per cob.  This can be the price that our own store buys them for, or that the local farmer sells them for. 
 
@@ -18,13 +18,13 @@ As for the currency, in this case our currency is a minted currency though it ca
 
 Now we want to specify our campfire that we wish to craft at. For this the Crafting/Crafting Table Node is used.
 
-![Guide Added Bench](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Added%20Bench.png)
+![Guide Added Bench](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Added%20Bench.png)
 
 Here we have set our campfire and all of its fees, upgrades and fuel inputs, or rather the lack thereof. Since this is representing a campfire that we own, we do not have any fees to deal with and can even leave the currency property blank.
 
 Now that we have our table, lets add the crafts. For this the Crafting/Crafting Recipe Node is used.
 
-![Guide Crafts Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Crafts%20Added.png)
+![Guide Crafts Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Crafts%20Added.png)
 
 
 
@@ -32,9 +32,9 @@ Here we have added the two crafts we wish to do. For this first the Crafting/Cra
 
 We have our crafts set and our items connected up, but how do we know what the actual price is supposed to be? That is other than the obvious relation where one input item turns into one output.
 
-For this there are two nodes that do some slightly different things: the Value/Value node and the Items/Ingredients List node. Lets add one of each.
+For this, there are two nodes that do some slightly different things: the Value/Value node and the Items/Ingredients List node. Lets add one of each.
 
-![Guide Value Nodes Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Value%20Nodes%20Added.png)
+![Guide Value Nodes Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Value%20Nodes%20Added.png)
 
 Here we have assigned an Items/Ingredients List node to the charred tomato output and a Value/Value node to the charred corn output.
 
@@ -48,7 +48,7 @@ Right now, we can see the cost that we expected and can charge 0.8Coin for our c
 
 However, say that we want to charge extra for each iteration that we have to craft these products on our campfire. This is simply done by changing the Fee/Craft value at the Craft/Crafting Table node.
 
-![Guide Fee Per Minute](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Fee%20Per%20Minute.png)
+![Guide Fee Per Minute](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Fee%20Per%20Minute.png)
 
 Here, we have added a fee of 0.5Coin per craft that we do. We also have to specify the currency now, as otherwise the values for undefined currencies are ignored by the graph.
 
@@ -60,7 +60,7 @@ The Value/Value node on the other hand, takes into account any additional fees t
 
 Now, as was alluded to, lets also specify that we want to burn birch wood at the campfire and also add a Value/Value node for the charred tomatoes to see their real value.
 
-![Guide Fuel Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Fuel%20Added.png)
+![Guide Fuel Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Fuel%20Added.png)
 
 The graph is getting quite complete now. We have added a new ingredient for our fuel: Birch Logs. We have also set the price for them to be 0.1Coin per. This can mean we value or own time to harvest them, or that we are buying these in for this price. In addition, we can also now see the actual value for the charred tomatoes.
 
@@ -72,7 +72,7 @@ We now have a pretty good graph that gives us usable values for our efforts. How
 
 For this we can use the Labor/Player, Labor/Module and the Labor/Labor nodes. Lets add these and connect them up.
 
-![Guide Efficiencies Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Efficiencies%20Added.png)
+![Guide Efficiencies Added](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Efficiencies%20Added.png)
 
 Here we have now specified that the campfire has a basic upgrade 4 module installed and that the our labor costs 0.1Coin per calorie.For the charred tomatoes, we can see that each Campfire Cooking labor costs 0.05Coin. This is because the player named "ceme" has the campfire cooking skill of level 1, which gives us a calorie reduction of 50% per labor of this type.
 
@@ -86,7 +86,7 @@ This is the end of our example graph and hopefully this guide has given you an i
 
 Before finishing up this guide though, there is one last thing we will want to do. In order to not loose all our work, just below the graph interface, there are three buttons:
 
-![Guide Save Buttons](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/Guide%20Save%20Buttons.png)
+![Guide Save Buttons](https://raw.githubusercontent.com/cem3cem3/CostCalculatorIssues/main/wikiImages/guide/Guide%20Save%20Buttons.png)
 
 These three buttons allow you to save your graph for future use.
 
